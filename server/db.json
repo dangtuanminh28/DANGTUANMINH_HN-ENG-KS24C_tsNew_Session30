@@ -2,22 +2,22 @@
   "tasks": [
     {
       "id": 1,
-      "name": "Quét nhà",
+      "title": "Quét nhà",
       "completed": true
     },
     {
       "id": 2,
-      "name": "Giặt quần áo",
+      "title": "Giặt quần áo",
       "completed": true
     },
     {
       "id": 3,
-      "name": "Nấu cơm",
+      "title": "Nấu cơm",
       "completed": true
     },
     {
       "id": 4,
-      "name": "Học React",
+      "title": "Học React",
       "completed": true
     }
   ]
